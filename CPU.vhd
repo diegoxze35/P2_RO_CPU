@@ -3,13 +3,11 @@ USE ieee.std_logic_1164.ALL;
 USE ieee.numeric_std.ALL;
 USE work.instructions.ALL;
 USE work.constants.ALL;
-USE work.program.ALL;
 
 ENTITY CPU IS
   PORT (
     clk : IN std_logic;
     reset : IN std_logic;
-    switch : IN std_logic_vector(1 DOWNTO 0);
     led : OUT std_logic_vector(4 DOWNTO 0);
     seg : OUT std_logic_vector(6 DOWNTO 0); 
     dig : OUT std_logic_vector(3 DOWNTO 0) 
@@ -23,7 +21,7 @@ ARCHITECTURE Behavioral OF CPU IS
   SIGNAL source : std_logic_vector(15 DOWNTO 0);
 
   TYPE STATE IS (FETCH_MEM, FETCH, DECODE, MEM_SYNC, EXE_MOV, EXE_ALU, EXE_BRAN, EXE_PAUSA, HALT_STATE);
-  SIGNAL current_state : STATE := FETCH;
+  SIGNAL current_state : STATE := FETCH_MEM;
   
   SIGNAL from_mem : boolean := false;
   SIGNAL flag_branch : std_logic := '0';
@@ -68,12 +66,7 @@ BEGIN
       t <= 0;
       counter <= 0;
       r <= (0 to 3 => (x"0000"));
-      -- Lógica de selección de programa igual...
-      IF NOT switch = "00" THEN PC <= EQ1_ADDR;
-      ELSIF NOT switch = "01" THEN PC <= EQ2_ADDR;
-      ELSIF NOT switch = "10" THEN PC <= EQ3_ADDR;
-      ELSE PC <= 255; END IF;
-
+      PC <= 0;
     ELSIF rising_edge(clk) THEN
       CASE current_state IS
         WHEN FETCH_MEM => 

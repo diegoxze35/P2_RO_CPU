@@ -1,0 +1,26 @@
+Quartus II Archive log --	D:/vhdl/P3RREAL/p3_cpu_ro/cpu_top_p2.qarlog
+
+Archive:	D:/vhdl/P3RREAL/p3_cpu_ro/cpu_top_p2.qar
+Date:		Sun Jan 11 17:31:09 2026
+Quartus II 64-Bit		13.1.0 Build 162 10/23/2013 SJ Web Edition
+
+	=========== Files Selected: ===========
+D:/vhdl/P3RREAL/p3_cpu_ro/ARITH_UNIT.vhd
+D:/vhdl/P3RREAL/p3_cpu_ro/COMPARATOR.vhd
+D:/vhdl/P3RREAL/p3_cpu_ro/COMPARATOR_1_BIT.vhd
+D:/vhdl/P3RREAL/p3_cpu_ro/CONSTANTS.vhd
+D:/vhdl/P3RREAL/p3_cpu_ro/CPU.vhd
+D:/vhdl/P3RREAL/p3_cpu_ro/Comparator.vhd
+D:/vhdl/P3RREAL/p3_cpu_ro/DISPLAY.vhd
+D:/vhdl/P3RREAL/p3_cpu_ro/INSTRUCTIONS.vhd
+D:/vhdl/P3RREAL/p3_cpu_ro/MAIN_MEMORY.vhd
+D:/vhdl/P3RREAL/p3_cpu_ro/cpu_top.qpf
+D:/vhdl/P3RREAL/p3_cpu_ro/cpu_top.qsf
+D:/vhdl/P3RREAL/p3_cpu_ro/db/cpu_top.cmp.hdb
+D:/vhdl/P3RREAL/p3_cpu_ro/db/cpu_top.db_info
+D:/vhdl/P3RREAL/p3_cpu_ro/incremental_db/compiled_partitions/cpu_top.db_info
+d:/altera/quartus/bin64/assignment_defaults.qdf
+	======= Total: 15 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.
